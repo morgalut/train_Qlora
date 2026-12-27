@@ -1,0 +1,8 @@
+Write a function that returns the n-th Fibonacci number iteratively with input validation.
+Write a function that flattens a nested list of arbitrary depth without recursion.
+Write a function that groups a list of dicts by a key and returns a dict of lists.
+Write a function that parses a simple INI-style config string into a nested dict.
+Write an LRU cache class with a fixed capacity, standard library only.
+Write a function that validates an IPv4 address string without using ipaddress.
+Write a function that merges overlapping intervals and returns them sorted.
+Write a token bucket rate limiter with a monotonic clock, standard library only.

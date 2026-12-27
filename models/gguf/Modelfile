@@ -1,0 +1,11 @@
+FROM ./qwen2.5-coder-14b-v2-e3-Q4_K_M.gguf
+
+PARAMETER num_ctx 16384
+PARAMETER temperature 0.0
+
+SYSTEM """
+Coding guardrails:
+1. For pathlib path-traversal checks, verify `target.is_relative_to(base)` (do NOT require `base == target.parent`, so valid subdirectories remain allowed).
+2. When manually parsing JSON string values, always skip whitespace after `:` and handle `\"` and `\\` escapes carefully (including truncated strings).
+3. Emit raw Cline XML tool calls without wrapping them in markdown fences.
+"""

@@ -1,0 +1,16 @@
+test_assistant_mask (test_train_qlora.DataTests.test_assistant_mask) ... ok
+test_atomic_json (test_train_qlora.DataTests.test_atomic_json) ... ok
+test_group_split_no_leak (test_train_qlora.DataTests.test_group_split_no_leak) ... ok
+test_marker_injection (test_train_qlora.DataTests.test_marker_injection) ... ok
+test_model_identity (test_train_qlora.DataTests.test_model_identity) ... ok
+test_no_truncation (test_train_qlora.DataTests.test_no_truncation) ... ok
+test_preserve_code_indentation (test_train_qlora.DataTests.test_preserve_code_indentation) ... ok
+test_reject_invalid_roles (test_train_qlora.DataTests.test_reject_invalid_roles) ... ok
+test_schemas (test_train_qlora.DataTests.test_schemas) ... ok
+test_single_group_rejected (test_train_qlora.DataTests.test_single_group_rejected) ... ok
+test_strict_verified_and_dedup (test_train_qlora.DataTests.test_strict_verified_and_dedup) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.005s
+
+OK

@@ -1,0 +1,73 @@
+# ---------------------------------------------------------------------------
+# local-llm-studio
+#
+# This repo tracks code and configuration only. Model weights, training runs
+# and generated datasets stay local: they are large, regenerable, and churn on
+# every pipeline run. See README.md for how to rebuild them.
+# ---------------------------------------------------------------------------
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environments (6+ GB) ------------------------------------------
+.venv/
+venv/
+env/
+
+# --- Editor / OS cruft ------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# --- Backup / scratch copies ------------------------------------------------
+*.bak
+*.orig
+*.rej
+*.tmp
+
+# --- Model weights (~60 GB): safetensors, GGUF, adapters, tokenizers --------
+# Ignore the tree's contents, then re-include the few hand-written files.
+# A fully ignored directory is never descended into, so the re-includes
+# below require this "ignore contents, walk back in" form.
+models/*
+!models/gguf/
+models/gguf/*
+!models/gguf/Modelfile
+
+# --- Training runs (~2 GB): checkpoints, adapters, per-run stage artifacts --
+runs/*
+!runs/.gitkeep
+
+# --- Generated datasets: rebuilt by the orchestrator ------------------------
+# Format is documented by datasets/README.md and datasets/sample.jsonl.
+datasets/*
+!datasets/README.md
+!datasets/sample.jsonl
+
+# --- Runtime logs -----------------------------------------------------------
+logs/*
+!logs/.gitkeep
+
+# --- Sandbox: scratch space for model-generated candidate code ---------------
+sandbox/*
+!sandbox/.gitkeep
+
+# --- Training lock files ----------------------------------------------------
+.training.lock
+
+# --- Large model formats, wherever they appear ------------------------------
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth

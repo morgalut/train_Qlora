@@ -1,0 +1,9 @@
+# Install a CUDA/Blackwell-compatible PyTorch wheel FIRST; see README.
+# These API-family bounds are targeted, not an environment tested on RTX 5080.
+transformers>=4.57.1,<4.58
+peft>=0.17.1,<0.19
+accelerate>=1.10,<2
+bitsandbytes>=0.48,<0.50
+datasets>=3.6,<5
+psutil>=5.9,<8
+safetensors>=0.5,<1
